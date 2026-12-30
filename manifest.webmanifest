@@ -9,7 +9,7 @@
  "background_color": "#4F2879",
  "theme_color": "#4E2A80",
  "lang": "vi",
- "description": "Academic Writing: viết bài luận từng bước (phân tích đề, dàn ý, mở bài, thân bài, kết bài, soát bài) và 6 dạng bài luận có khung 4 đoạn, bài mẫu tô màu, 10 câu trắc nghiệm sau mỗi phần, luyện viết có AI nhận xét.",
+ "description": "Academic Writing: viết bài luận từng bước (phân tích đề, dàn ý, mở bài, thân bài, kết bài, soát bài) và 6 dạng bài luận có khung 4 đoạn, bài mẫu tô màu, 10 câu trắc nghiệm sau mỗi phần; luyện riêng dàn ý, mở bài, kết bài, toàn bài cho cả 6 dạng, có AI nhận xét.",
  "icons": [
   {
    "src": "icon-192.png",
